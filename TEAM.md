@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Cá nhân (Dương Mạnh Hùng) · Lớp: L3A · Repo: K5-L3A-Track3-Day21-DuongManhHung-2A202603431-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Dương Mạnh Hùng (trưởng nhóm) | 2A202603431 | Thực hiện toàn bộ (cá nhân) | có |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## DuongManhHung-2A202603431
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4
+- Đã làm gì: Thực hiện toàn bộ quy trình bài lab cá nhân trên đường LogiX gồm kiểm tra loss mask (CP1), huấn luyện adapter LoRA `r=16, α=32, all-linear` trên GPU RTX 3050 (CP2), đánh giá công bằng base (zero/few-shot) vs adapted kèm kiểm tra regression trên contract SQL (CP3), và xuất GGUF (f16, Q8_0, Q4_K_M) chạy kiểm chứng lại qua `llama-server` (CP4) cùng hoàn thiện báo cáo kết quả.
+- Đóng góp: 100%
